@@ -58,3 +58,10 @@
 
 [Pentestmonkey's Informix SQL Injection Cheat Sheet](http://pentestmonkey.net/cheat-sheet/sql-injection/informix-sql-injection-cheat-sheet)
 
+[Bobby-tables.com's guide to preventing SQLi in almost every language](http://bobby-tables.com/)
+
+[OWASP's SQL Prevention Cheatsheet](https://www.owasp.org/index.php/SQL_Injection_Prevention_Cheat_Sheet)
+
+### SQLMap Cheatsheet
+
+[SQLMap Cheatsheet](https://packetstorm.sigterm.no/papers/cheatsheets/sqlmap-cheatsheet-1.0-SDB.pdf)
