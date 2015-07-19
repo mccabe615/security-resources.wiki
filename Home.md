@@ -1,4 +1,5 @@
-# Welcome to the appsec wiki! These are resources, tools and attacks collected from the internet to help with appsec testing.
+# Welcome to the security testing wiki!
+These are resources, tools and attacks collected from the internet to help with appsec testing.
 
 ## General SQLI Resources
 
