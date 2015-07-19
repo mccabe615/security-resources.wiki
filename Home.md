@@ -1,6 +1,60 @@
-Welcome to the security-resources wiki!
+# Welcome to the appsec wiki! These are resources, tools and attacks collected from the internet to help with appsec testing.
 
 [Pwnwiki](http://pwnwiki.io/#!index.md)
 
 [Cheatsheets](https://www.dropbox.com/sh/ry4k6kuk8lm7ei2/AACWcY7gzhugRzn05QohpTlRa?dl=0)
+
+###General SQLI Resources
+
+[W3school's - SQL injection](http://sqlzoo.net/hack/)
+
+[SQLZoo's SQL Injection walkthrough51](http://sqlzoo.net/hack/)
+
+[NTO's SQLi Cheatsheet](http://www.ntobjectives.com/files/SQL_Injection_Cheat_Sheet.pdf)
+
+[Websec.ca's SQLi mega-resource](http://websec.ca/kb/sql_injection)
+
+[Ferruh Mavituna's SQLi cheatsheet](http://ferruh.mavituna.com/sql-injection-cheatsheet-oku/)
+
+[The SQL Injection Wiki](http://www.sqlinjectionwiki.com/)
+
+## DBMS Specific Resources:
+
+### mySQL:
+
+[PentestMonkey's mySQL injection cheatsheet](http://pentestmonkey.net/cheat-sheet/sql-injection/mysql-sql-injection-cheat-sheet)
+
+[Reiners mySQL injection Filter Evasion Cheatsheet](https://websec.wordpress.com/2010/12/04/sqli-filter-evasion-cheat-sheet-mysql/)
+
+### MSSQL:
+
+[EvilSQL's Error/Union/Blind MSSQL Cheatsheet](http://evilsql.com/main/page2.php)
+
+[PentestMonkey's MSSQL SQLi injection Cheatsheet](http://pentestmonkey.net/cheat-sheet/sql-injection/mssql-sql-injection-cheat-sheet)
+
+### ORACLE:
+
+[PentestMonkey's Oracle SQLi Cheatsheet](http://pentestmonkey.net/cheat-sheet/sql-injection/oracle-sql-injection-cheat-sheet)
+
+### POSTGRES:
+
+[PentestMonkey's Postgres SQLi Cheatsheet](http://pentestmonkey.net/cheat-sheet/sql-injection/postgres-sql-injection-cheat-sheet)
+
+### Rails
+
+[Ruby on Rails (Active Record) SQL Injection Guide](http://rails-sqli.org/)
+
+### SQLite
+
+[SQLite3 Injection Cheat sheet](https://sites.google.com/site/0x7674/home/sqlite3injectioncheatsheet)
+
+### Others
+
+[Access SQLi Cheatsheet](http://nibblesec.org/files/MSAccessSQLi/MSAccessSQLi.html)
+
+[PentestMonkey's Ingres SQL Injection Cheat Sheet](http://pentestmonkey.net/cheat-sheet/sql-injection/ingres-sql-injection-cheat-sheet)
+
+[Pentestmonkey's DB2 SQL Injection Cheat Sheet](http://pentestmonkey.net/cheat-sheet/sql-injection/db2-sql-injection-cheat-sheet)
+
+[Pentestmonkey's Informix SQL Injection Cheat Sheet](http://pentestmonkey.net/cheat-sheet/sql-injection/informix-sql-injection-cheat-sheet)
 
