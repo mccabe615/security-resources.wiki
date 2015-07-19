@@ -6,7 +6,7 @@
 #### Link to various cheatsheets
 [Cheatsheets](https://www.dropbox.com/sh/ry4k6kuk8lm7ei2/AACWcY7gzhugRzn05QohpTlRa?dl=0)
 
-###General SQLI Resources
+## General SQLI Resources
 
 [W3school's - SQL injection](http://sqlzoo.net/hack/)
 
