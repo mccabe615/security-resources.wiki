@@ -62,10 +62,41 @@
 
 [SQLMap Cheatsheet](https://packetstorm.sigterm.no/papers/cheatsheets/sqlmap-cheatsheet-1.0-SDB.pdf)
 
-## Misc
+### Tools
 
-#### Post Exploitation Steps
-[Pwnwiki](http://pwnwiki.io/#!index.md)
+[NoSQLMap](https://github.com/tcstool/NoSQLMap)
 
-#### Link to various cheatsheets
+### Link to various cheatsheets
 [Cheatsheets](https://www.dropbox.com/sh/ry4k6kuk8lm7ei2/AACWcY7gzhugRzn05QohpTlRa?dl=0)
+
+[preeny - Some helpful preload libraries for pwning stuff.](https://github.com/zardus/preeny)
+
+[ClickJacking PoC](https://github.com/sensepost/jack)
+
+## XSS
+
+[retire.js - discover vulnerable js versions](https://github.com/RetireJS/retire.js)
+
+[casperXSS - Reflective/DOM XSS](https://github.com/gabemarshall/casperXSS)
+
+### HTML 5
+
+[HTML5 Security Cheatsheet](https://github.com/cure53/H5SC)
+
+## Mobile
+
+[idb](https://github.com/dmayer/idb)
+
+## Exploits
+
+[exploit-database](https://github.com/offensive-security/exploit-database)
+
+[https://github.com/PenturaLabs/Linux_Exploit_Suggester](https://github.com/PenturaLabs/Linux_Exploit_Suggester)
+
+[Pwnwiki - Post Exploitation Steps](http://pwnwiki.io/#!index.md)
+
+## Analysis
+
+[pipal - password analyser](https://github.com/digininja/pipal)
+
+## Misc
