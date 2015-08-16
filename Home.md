@@ -101,3 +101,7 @@ These are resources, tools and attacks collected from the internet to help with 
 [pipal - password analyser](https://github.com/digininja/pipal)
 
 ## Misc
+
+### Other lists
+
+[Awesome-Security](https://github.com/sbilly/awesome-security)
