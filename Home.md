@@ -86,7 +86,12 @@ These are resources, tools and attacks collected from the internet to help with 
 
 ## Mobile
 
+### iOS
 [idb](https://github.com/dmayer/idb)
+
+[iRet](https://www.veracode.com/iret-ios-reverse-engineering-toolkit)
+
+### Android
 
 ## Exploits
 
