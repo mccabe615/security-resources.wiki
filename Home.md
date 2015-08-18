@@ -100,6 +100,10 @@ These are resources, tools and attacks collected from the internet to help with 
 
 [pipal - password analyser](https://github.com/digininja/pipal)
 
+## Fuzzing
+
+[List of 'naughty' strings](https://github.com/minimaxir/big-list-of-naughty-strings)
+
 ## Misc
 
 ### Other lists
