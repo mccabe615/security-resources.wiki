@@ -104,6 +104,8 @@ These are resources, tools and attacks collected from the internet to help with 
 
 [List of 'naughty' strings](https://github.com/minimaxir/big-list-of-naughty-strings)
 
+[AFL fuzzer](http://lcamtuf.coredump.cx/afl/)
+
 ## Misc
 
 ### Other lists
