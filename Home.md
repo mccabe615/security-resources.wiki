@@ -15,6 +15,8 @@ These are resources, tools and attacks collected from the internet to help with 
 
 [The SQL Injection Wiki](http://www.sqlinjectionwiki.com/)
 
+[SQLi Resources](http://websec.ca/kb/sql_injection)
+
 ## DBMS Specific Resources:
 
 ### mySQL:
