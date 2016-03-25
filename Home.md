@@ -84,6 +84,8 @@ These are resources, tools and attacks collected from the internet to help with 
 
 [casperXSS - Reflective/DOM XSS](https://github.com/gabemarshall/casperXSS)
 
+[XSS Payloads - Payloads for using](http://www.xss-payloads.com/)
+
 ### HTML 5
 
 [HTML5 Security Cheatsheet](https://github.com/cure53/H5SC)
